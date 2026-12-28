@@ -1,0 +1,26 @@
+:root {
+    --purple500: hsl(259, 100%, 65%);
+    --red400: hsl(0, 100%, 67%);
+    --grey100: hsl(0, 0%, 94%);
+    --grey200: hsl(0, 0%, 86%);
+    --grey500: hsl(0, 1%, 44%);
+}
+
+body {
+    position: relative;
+    background-color: var(--grey100);
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main {
+    position: relative;
+    background-color: white;
+    width: 80%;
+    margin: 50px auto 0px auto;
+    border-radius: 20px 20px 100px 20px;
+    padding: 20px;
+    left: 0%;
+    top: 30%;
+}
