@@ -24,3 +24,50 @@ main {
     left: 0%;
     top: 30%;
 }
+
+.time-inputs {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: fit-content;
+    padding: 3px;
+}
+
+.input-container {
+    width: fit-content;
+    padding: 0px 7px;
+}
+
+.result-number {
+    color: var(--purple500);
+}
+
+.arrow-icon {
+    background-color: var(--purple500);
+    border-radius: 50%;
+    padding: 20px;
+    width: 35px;
+    position: absolute;
+    top: 25%;
+    left: 37%;
+}
+
+input[type="number"] {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    width: 2em;
+    border: 2px solid black;
+}
+
+input[type="number"].year-input {
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    width: 3em;
+    border: 2px solid black;
+}
+
+hr {
+    margin: 50px 0px;
+}
