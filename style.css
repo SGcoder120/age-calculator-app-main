@@ -84,3 +84,7 @@ label {
     font-weight: bold;
     letter-spacing: 0.1rem;
 }
+
+.result {
+    font-style: italic;
+}

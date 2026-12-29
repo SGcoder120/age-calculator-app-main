@@ -19,33 +19,36 @@
 <body>
 
     <main>
-        <div class="time-inputs">
-            <div class="input-container day-dd">
-                <label for="day-input">DAY</label>
-                <br>
-                <input type="number" placeholder="DD" class="day-input" id="day-input">
-            </div>
+        <form>
+            <div class="time-inputs">
+                <div class="input-container day-dd">
+                    <label for="day-input">DAY</label>
+                    <br>
+                    <input type="number" placeholder="DD" class="day-input" id="day-input" min="1" max="31">
+                </div>
 
-            <div class="input-container month-mm">
-                <label for="month-input">MONTH</label>
-                <br>
-                <input type="number" placeholder="MM" class="month-input" id="month-input">
-            </div>
+                <div class="input-container month-mm">
+                    <label for="month-input">MONTH</label>
+                    <br>
+                    <input type="number" placeholder="MM" class="month-input" id="month-input" min="1" max="12">
+                </div>
 
-            <div class="input-container year-yyyy">
-                <label for="year-input">YEAR</label>
-                <br>
-                <input type="number" placeholder="YYYY" class="year-input" id="year-input">
+                <div class="input-container year-yyyy">
+                    <label for="year-input">YEAR</label>
+                    <br>
+                    <input type="number" placeholder="YYYY" class="year-input" id="year-input" min="0" max="9999">
+                </div>
             </div>
-        </div>
-        <hr>
-        <img src="./assets/images/icon-arrow.svg" alt="arrow-icon" class="arrow-icon">
-        <div>
-            <h1 class="result"><span class="result-number result-number-yyyy">--</span> years</h1>
-            <h1 class="result"><span class="result-number result-number-mm">--</span> months</h1>
-            <h1 class="result"><span class="result-number result-number-dd">--</span> days</h1>
-        </div>
+            <hr>
+            <img src="./assets/images/icon-arrow.svg" alt="arrow-icon" class="arrow-icon">
+            <div class="result-container">
+                <h1 class="result"><span class="result-number result-number-yyyy">--</span> years</h1>
+                <h1 class="result"><span class="result-number result-number-mm">--</span> months</h1>
+                <h1 class="result"><span class="result-number result-number-dd">--</span> days</h1>
+            </div>
+        </form>
     </main>
+    <script src="script.js"></script>
 </body>
 
 </html>
