@@ -75,7 +75,7 @@ input[type="number"] {
 }
 
 hr {
-    margin: 72px 0px;
+    margin: 72px 0px 72px 0px;
 }
 
 label {
@@ -97,3 +97,5 @@ label {
     padding: 0px;
     cursor: pointer;
 }
+
+@media (min-width: 768px) {}

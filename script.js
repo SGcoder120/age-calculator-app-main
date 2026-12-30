@@ -23,7 +23,7 @@ function differenceFromNow(startDate) {
     largestUnit: "years",
     smallestUnit: "days"
   });
-  return [diff.years, diff.months, diff.days];
+  return { years: diff.years, months: diff.months, days: diff.days };
 }
 
 function zfill(num, width) {
@@ -38,7 +38,7 @@ formElem.addEventListener("submit", (event) => {
   event.preventDefault();
   let result = differenceFromNow(`${zfill(yearInputElem.value, 4)}-${zfill(monthInputElem.value, 2)}-${zfill(dayInputElem.value, 2)}`);
   console.log(result);
-  dayResultElem.textContent = dayInputElem.value;
-  monthResultElem.textContent = monthInputElem.value;
-  yearResultElem.textContent = yearInputElem.value;
+  dayResultElem.textContent = result.days;
+  monthResultElem.textContent = result.months;
+  yearResultElem.textContent = result.years;
 });
