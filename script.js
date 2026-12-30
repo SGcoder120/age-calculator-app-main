@@ -6,29 +6,11 @@ let dayInputElem = document.querySelector(".day-input");
 let monthInputElem = document.querySelector(".month-input");
 let yearInputElem = document.querySelector(".year-input");
 
-dayInputElem.addEventListener("input", () => {
-  if (dayInputElem.value) {
-    dayResultElem.textContent = dayInputElem.value;
-  } else {
-    dayResultElem.textContent = "--";
-  }
-});
+let formElem = document.querySelector("form")
 
-monthResultElem.addEventListener("input", () => {
-  if (monthInputElem.value) {
-    monthResultElem.textContent = monthInputElem.value;
-  } else {
-    monthResultElem.textContent = "--";
-  }
-});
-
-yearResultElem.addEventListener("input", () => {
-  if (yearInputElem.value) {
-    yearResultElem.textContent = yearInputElem.value;
-  } else {
-    yearResultElem.textContent = "--";
-  }
-});
+let dayValue = 1;
+let monthValue = 1;
+let yearValue = 2000;
 
 function validDate(date) {
   return date instanceof Date && !isNaN(date.getTime());
@@ -44,4 +26,19 @@ function differenceFromNow(startDate) {
   return [diff.years, diff.months, diff.days];
 }
 
-console.log(differenceFromNow("2024-01-01"));
+function zfill(num, width) {
+  let str = String(num);
+  if (str[0] === '-') {
+    return '-' + str.slice(1).padStart(width - 1, '0');
+  }
+  return str.padStart(width, '0');
+}
+
+formElem.addEventListener("submit", (event) => {
+  event.preventDefault();
+  let result = differenceFromNow(`${zfill(yearInputElem.value, 4)}-${zfill(monthInputElem.value, 2)}-${zfill(dayInputElem.value, 2)}`);
+  console.log(result);
+  dayResultElem.textContent = dayInputElem.value;
+  monthResultElem.textContent = monthInputElem.value;
+  yearResultElem.textContent = yearInputElem.value;
+});

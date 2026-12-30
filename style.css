@@ -75,7 +75,7 @@ input[type="number"] {
 }
 
 hr {
-    margin: 50px 0px;
+    margin: 72px 0px;
 }
 
 label {
@@ -87,4 +87,13 @@ label {
 
 .result {
     font-style: italic;
+}
+
+.submit-btn {
+    appearance: none;
+    -webkit-appearance: none;
+    background: var(--purple500);
+    border: 0px;
+    padding: 0px;
+    cursor: pointer;
 }
