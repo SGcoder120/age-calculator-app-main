@@ -110,9 +110,9 @@ label {
     }
 
     .arrow-icon {
-        left: 80%;
         top: 24%;
-        width: 60px;
+        left: 78%;
+        width: 65px;
         padding: 30px;
     }
 
@@ -127,5 +127,6 @@ label {
 
     hr {
         margin: 50px 0px 40px 0px;
+        width: 85%;
     }
 }
