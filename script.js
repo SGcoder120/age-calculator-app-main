@@ -42,3 +42,51 @@ formElem.addEventListener("submit", (event) => {
   monthResultElem.textContent = result.months;
   yearResultElem.textContent = result.years;
 });
+
+dayInputElem.addEventListener("invalid", () => {
+  document.querySelector(".error-dd").textContent = "Day must be valid.";
+  document.querySelector(".error-dd").style.color = "hsl(0, 100%, 67%)";
+  document.querySelector("label[for='day-input']").style.color = "hsl(0, 100%, 67%)";
+});
+
+dayInputElem.addEventListener("input", () => {
+  if (dayInputElem.validity.valid) {
+    document.querySelector(".error-dd").textContent = "";
+    document.querySelector(".error-dd").style.color = "";
+    document.querySelector("label[for='day-input'").style.color = "hsl(0, 1%, 44%)";
+  }
+});
+
+monthInputElem.addEventListener("invalid", () => {
+  document.querySelector(".error-mm").textContent = "Month must be valid.";
+  document.querySelector(".error-mm").style.color = "hsl(0, 100%, 67%)";
+  document.querySelector("label[for='month-input']").style.color = "hsl(0, 100%, 67%)";
+});
+
+monthInputElem.addEventListener("input", () => {
+  if (monthInputElem.validity.valid) {
+    document.querySelector(".error-mm").textContent = "";
+    document.querySelector(".error-mm").style.color = "";
+    document.querySelector("label[for='month-input'").style.color = "hsl(0, 1%, 44%)";
+  }
+});
+
+yearInputElem.addEventListener("invalid", () => {
+  document.querySelector(".error-yyyy").textContent = "Year must be valid.";
+  document.querySelector(".error-yyyy").style.color = "hsl(0, 100%, 67%)";
+  document.querySelector("label[for='year-input']").style.color = "hsl(0, 100%, 67%)";
+});
+
+yearInputElem.addEventListener("input", () => {
+  if (yearInputElem.validity.valid) {
+    document.querySelector(".error-yyyy").textContent = "";
+    document.querySelector(".error-yyyy").style.color = "";
+    document.querySelector("label[for='year-input']").style.color = "hsl(0, 1%, 44%)";
+  }
+
+  if (Number(yearInputElem.value) > new Date().getFullYear()) {
+    document.querySelector(".error-yyyy").textContent = "Year must be in the past";
+    document.querySelector(".error-yyyy").style.color = "red";
+    document.querySelector("label[for='year-input']").style.color = "hsl(0, 100%, 67%)";
+  }
+});

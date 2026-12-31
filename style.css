@@ -98,6 +98,10 @@ label {
     cursor: pointer;
 }
 
+input[type="number"]:invalid {
+    border-color: var(--red400);
+}
+
 @media (min-width: 768px) {
     .input-container.month-mm {
         margin-left: 20px;
