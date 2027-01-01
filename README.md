@@ -28,7 +28,7 @@ Users should be able to:
 
 ### Screenshot
 
-![Age calculator app preview](./desktop.jpg)
+![Age calculator app preview](./desktop.png)
 ![Age calculator mobile preview](./mobile.png)
 
 ### Links
