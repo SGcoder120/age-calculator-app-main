@@ -19,12 +19,13 @@
 <body>
 
     <main>
-        <form type="submit">
+        <form novalidate type="submit">
             <div class="time-inputs">
                 <div class="input-container day-dd">
                     <label for="day-input">DAY</label>
                     <br>
-                    <input type="number" placeholder="DD" class="day-input" id="day-input" min="1" max="31" value="1">
+                    <input type="number" placeholder="DD" class="day-input" id="day-input" min="1" max="31" value="1"
+                        required>
                     <div class="error-container error-dd"></div>
                 </div>
 
@@ -32,7 +33,7 @@
                     <label for="month-input">MONTH</label>
                     <br>
                     <input type="number" placeholder="MM" class="month-input" id="month-input" min="1" max="12"
-                        value="1">
+                        value="1" required>
                     <div class="error-container error-mm"></div>
                 </div>
 
@@ -40,7 +41,7 @@
                     <label for="year-input">YEAR</label>
                     <br>
                     <input type="number" placeholder="YYYY" class="year-input" id="year-input" min="0" max="9999"
-                        value="2000">
+                        value="2000" required>
                     <div class="error-container error-yyyy"></div>
                 </div>
             </div>
